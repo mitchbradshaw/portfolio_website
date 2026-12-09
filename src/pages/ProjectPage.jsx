@@ -1,5 +1,5 @@
 import { useParams, useNavigate } from 'react-router-dom'
-import { Container, Text, Image, Button, HStack, Badge } from '@chakra-ui/react'
+import { Container, Text, Image, Button, HStack, Badge, List } from '@chakra-ui/react'
 import { projects } from '../data/projects'
 
 const ProjectPage = () => {
@@ -26,7 +26,15 @@ const ProjectPage = () => {
         ))}
       </HStack>
       <Image src={project.thumbnail} alt={project.title} borderRadius="md" mb={6} />
-      <Text fontSize="md">{project.fullDescription}</Text>
+      {Array.isArray(project.fullDescription) ? (
+        <List.Root gap={2} ps={5}>
+          {project.fullDescription.map((point, i) => (
+            <List.Item key={i}>{point}</List.Item>
+          ))}
+        </List.Root>
+      ) : (
+        <Text fontSize="md">{project.fullDescription}</Text>
+      )}
       {project.link && (
         <Button mt={8} as="a" href={project.link} target="_blank" rel="noopener noreferrer">
           View on GitHub

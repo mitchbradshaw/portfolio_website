@@ -1,0 +1,10 @@
+# Elective course work - computational fluid dynamics
+- simulated fluid flow, temperature, shock waves
+
+## Suggestions
+- <span style="color:purple">*Rename this file to cfd_sims_mech6480.md so it previews as markdown*</span>
+- <span style="color:purple">*Solver or language used (own code in Python/Julia? OpenFOAM? Ansys?)*</span>
+- <span style="color:purple">*Numerical methods covered (finite volume, upwinding, time stepping)*</span>
+- <span style="color:purple">*One headline simulation to feature, e.g. a shock-tube or lid-driven cavity*</span>
+- <span style="color:purple">*Media idea: animated gifs of the flow, temperature and shock fields work well on cards*</span>
+- <span style="color:purple">*Media folder: media/cfd-mech6480/*</span>

@@ -25,3 +25,5 @@ dist-ssr
 
 # Private planning notes (personal, never commit or deploy)
 /private/
+
+media/
